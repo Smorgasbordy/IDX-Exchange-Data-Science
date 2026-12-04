@@ -105,3 +105,10 @@ While this file had been updated weekly throughout the project, a more concise d
 * Write a README describing: dataset source, preprocessing, models tested, and best results.
 * Document instructions to re-run the code and launch the app.
 * **Deliverables**: README.md
+
+## Week Eleven: Presentation:
+This week we had to create a slideshow summarizing our work over the course of the internship.
+
+### Tasks:
+* Prepare a slide deck summarizing: data, methods, models, evaluation, Streamlit demo.
+* **Deliverable**: Presentation Slides.pdf
