@@ -87,7 +87,8 @@ Streamlit Folder                  Week 9 - Streamlit Prediction App
 - model.joblib                           - Model Download
 - city_encoder.joblib                    - Encoder Download
 
-Text Files                        Week 10 - Documentation
+Other Files                       Week 10 - Documentation
 - README.md                               - Key Findings
 - week_by_week_summary.md                 - Weekly Summary of Findings
+- Presentation Slides.pdf         Week 11 - Presentation
 ```
